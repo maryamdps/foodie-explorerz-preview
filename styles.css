@@ -616,3 +616,84 @@ body p:not(.kicker):not(.eyebrow),
 @media(max-width:650px){
   .privacy-page .section .split .h2{font-size:19px}
 }
+
+
+/* Food Guides page: consistent alignment for section headings, guide tiles and city/article cards */
+.guides-page .section-head{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(260px,390px);
+  align-items:end;
+  column-gap:48px;
+}
+.guides-page .section-head>div,
+.guides-page .section-head>.body-copy{
+  min-width:0;
+  margin:0;
+  text-align:left;
+}
+.guides-page .section-head>div{align-self:end}
+.guides-page .section-head>.body-copy{align-self:end;max-width:390px}
+.guides-page .guide-bridge{
+  margin:0 0 28px;
+  text-align:left;
+}
+.guides-page .guide-grid{
+  align-items:stretch;
+}
+.guides-page .guide-tile{
+  min-width:0;
+  text-align:left;
+  justify-content:flex-start;
+  align-items:flex-end;
+}
+.guides-page .guide-tile>div{
+  width:100%;
+  text-align:left;
+}
+.guides-page .guide-tile h3{
+  max-width:100%;
+  margin:8px 0 0;
+  line-height:1.15;
+}
+.guides-page .blog-cities{
+  align-items:stretch;
+}
+.guides-page .blog-city{
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  align-items:flex-start;
+  text-align:left;
+}
+.guides-page .blog-city>div{
+  width:100%;
+  text-align:left;
+}
+.guides-page .blog-city h3{
+  margin:16px 0 10px;
+  min-height:1.1em;
+  line-height:1.1;
+}
+.guides-page .blog-city p{
+  margin:0;
+  min-height:4.5em;
+  text-align:left;
+}
+.guides-page .blog-city .city-status{
+  display:block;
+  margin-top:24px;
+  text-align:left;
+}
+@media(max-width:650px){
+  .guides-page .section-head{
+    display:block;
+  }
+  .guides-page .section-head>.body-copy{
+    max-width:none;
+    margin-top:18px;
+  }
+  .guides-page .blog-city p{
+    min-height:0;
+  }
+}
