@@ -697,3 +697,37 @@ body p:not(.kicker):not(.eyebrow),
     min-height:0;
   }
 }
+
+/* Guides page: align city section with the interest section and give destination cards more room */
+.guides-page .city-guides{
+  padding:100px 0 0;
+  margin-top:0;
+}
+.guides-page .city-guides .section-head{
+  width:100%;
+}
+.guides-page .blog-cities{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:22px;
+}
+.guides-page .blog-city{
+  min-height:300px;
+  padding:30px;
+}
+@media(max-width:900px){
+  .guides-page .blog-cities{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+@media(max-width:650px){
+  .guides-page .city-guides{
+    padding-top:72px;
+  }
+  .guides-page .blog-cities{
+    grid-template-columns:1fr;
+  }
+  .guides-page .blog-city{
+    min-height:230px;
+  }
+}
+
