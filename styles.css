@@ -731,3 +731,37 @@ body p:not(.kicker):not(.eyebrow),
   }
 }
 
+
+
+/* Guides editorial system: featured stories and category landing pages */
+.featured-articles{padding-top:78px;padding-bottom:82px;background:var(--paper)}
+.featured-articles .section-head{margin-bottom:34px}
+.article-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.article-card{display:flex;flex-direction:column;min-width:0;background:var(--cream);border:1px solid var(--line)}
+.article-image{position:relative;min-height:280px;background-size:cover;background-position:center}
+.article-status{position:absolute;left:18px;bottom:18px;padding:9px 12px;background:var(--cream);color:var(--ink);font-size:10px;font-weight:700;letter-spacing:.12em}
+.article-content{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:25px 27px 27px}
+.article-content .kicker{font-size:10px;margin-bottom:10px}
+.article-content h3{font:500 clamp(25px,2.6vw,34px)/1.15 var(--serif);margin:0 0 12px}
+.article-content p:not(.kicker){font-size:15px;line-height:1.7;color:#55574f;margin:0 0 20px}
+.article-note{margin-top:auto;padding-top:8px;font-size:12px;font-weight:700;color:var(--accent)}
+.category-page .page-hero{padding-bottom:45px}
+.category-breadcrumb{padding:0 8%;margin:0 auto 28px;max-width:1500px;font-size:12px;color:var(--muted)}
+.category-breadcrumb a{color:var(--ink);font-weight:700}
+.category-intro{max-width:720px}
+.category-articles{padding-top:36px}
+.category-articles .section-head{margin-bottom:30px}
+.category-empty{padding:45px 34px;background:var(--paper);text-align:center;max-width:850px;margin:0 auto}
+.category-empty .kicker{margin-bottom:14px}
+.category-empty h2{font:500 clamp(30px,4vw,44px)/1.15 var(--serif);margin:0 0 12px}
+.category-empty p{max-width:570px;margin:0 auto;color:#55574f;font-size:15px;line-height:1.75}
+.category-page .article-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.category-page .article-card{min-height:100%}
+@media(max-width:650px){
+ .featured-articles{padding-top:65px;padding-bottom:65px}
+ .article-grid,.category-page .article-grid{grid-template-columns:1fr}
+ .article-image{min-height:230px}
+ .article-content{padding:22px}
+ .category-breadcrumb{padding:0 6%}
+ .category-empty{padding:34px 22px}
+}
