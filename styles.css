@@ -698,7 +698,7 @@ body p:not(.kicker):not(.eyebrow),
   }
 }
 
-/* Guides page: align city section with the interest section and give destination cards more room */
+/* Guides page: align city section and fit all four destination cards in one row */
 .guides-page .city-guides{
   padding:100px 0 0;
   margin-top:0;
@@ -707,12 +707,12 @@ body p:not(.kicker):not(.eyebrow),
   width:100%;
 }
 .guides-page .blog-cities{
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:22px;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:18px;
 }
 .guides-page .blog-city{
-  min-height:300px;
-  padding:30px;
+  min-height:245px;
+  padding:24px;
 }
 @media(max-width:900px){
   .guides-page .blog-cities{
