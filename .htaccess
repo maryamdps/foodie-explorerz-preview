@@ -1,6 +1,17 @@
 Options -MultiViews
 RewriteEngine On
 
+# Offer a Markdown representation of the homepage to agents that request it.
+RewriteCond %{HTTP:Accept} text/markdown [NC]
+RewriteRule ^$ index.md [T=text/markdown,L]
+
+# Advertise the site's agent-readable resources on the homepage.
+AddType text/markdown .md
+SetEnvIf Request_URI "^/$" is_homepage
+<IfModule mod_headers.c>
+  Header set Link "</llms.txt>; rel="describedby"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown" env=is_homepage
+</IfModule>
+
 # Redirect legacy .html URLs to clean URLs
 RewriteCond %{THE_REQUEST} \s/+([a-zA-Z0-9_-]+)\.html[\s?] [NC]
 RewriteRule ^([a-zA-Z0-9_-]+)\.html$ /$1 [R=301,L,NE]
