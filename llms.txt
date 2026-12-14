@@ -28,6 +28,7 @@ Foodie Explorerz helps restaurants, cafés, hospitality groups, food and beverag
 - [Food Guides](https://foodieexplorerz.com/guides): Editorial food discovery guides.
 - [Halal-Friendly Finds](https://foodieexplorerz.com/halal-friendly-finds): Halal-friendly dining discovery.
 - [Halal Budget Eats in Kowloon](https://foodieexplorerz.com/halal-budget-eats-kowloon): Guide to budget-friendly Halal food options in Kowloon.
+- [Halal Budget Eats on Hong Kong Island](https://foodieexplorerz.com/halal-budget-eats-hong-kong-island): Guide to budget-friendly Halal food options on Hong Kong Island.
 - [How We Check Halal Places](https://foodieexplorerz.com/how-we-check-halal-places): Editorial approach to checking and describing Halal places.
 - [Vegetarian & Vegan](https://foodieexplorerz.com/vegetarian-vegan): Vegetarian and vegan food discovery.
 - [Hong Kong Food Trails](https://foodieexplorerz.com/hong-kong-food-trails): Hong Kong food discovery routes and trails.
